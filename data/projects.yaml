@@ -60,7 +60,7 @@
   description: "Minimal ROS 2 on Alpine Linux — lightweight container for edge deployment"
 - repo: edge-ai-performance-aware-course
   section: "DevOps & Tooling"
-  description: "Production C++ for CV/AI Python developers, with performance measured on x86, CUDA and Jetson"
+  description: "Performance-aware Edge AI for AI/CV Developers"
 - repo: agent-sdlc
   section: "DevOps & Tooling"
   description: "Agent rules, skills, and gates for AI-assisted software development"
