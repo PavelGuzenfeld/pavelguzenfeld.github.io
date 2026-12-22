@@ -5,6 +5,6 @@ Disallow:
 Disallow: /
 {{- end }}
 Sitemap: {{ "sitemap.xml" | absURL }}
-{{- range $repo, $url := site.Data.docs }}
+{{- range $repo, $url := hugo.Data.docs }}
 Sitemap: {{ $url }}sitemap.xml
 {{- end }}
